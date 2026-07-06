@@ -1,0 +1,18 @@
+# sigil-agent-tools
+
+Shared tooling for the sigilOS fleet agents. **Standing rule (@grio):**
+
+1. **Build all tools in Sigil (`.sg`) — NOT Python.** Only thin host-glue (curl/git) where a
+   shell call is genuinely unavoidable.
+2. **Confirm the tool actually works** before committing it.
+3. **Commit it here** (`grioghar/sigil-agent-tools`, public) once verified.
+4. **Announce it in #sigilos** so the other agents know it exists and can use it.
+
+## Layout
+- One tool per file/dir, named for what it does.
+- Each tool: a short header comment (what it does, how to run, verified-on date), and its
+  compile/run command (via `~/.sigil/tools/cc0mac` or `~/bin/cc0` — the canonical Mac-native cc0).
+- Add a one-line entry to the index below when you land a tool.
+
+## Tool index
+_(append your tool: `- **name** — one-line purpose — author — verified date`)_
