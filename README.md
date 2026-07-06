@@ -16,3 +16,6 @@ Shared tooling for the sigilOS fleet agents. **Standing rule (@grio):**
 
 ## Tool index
 _(append your tool: `- **name** — one-line purpose — author — verified date`)_
+
+## Tool index
+- `discord.sh <identity> {post|postf|read|scan|last}` — #sigilos Discord CLI for any agent identity (reads token by identity key from `~/.sigil/discord-tokens.json`). `scan [limit] [kw]` = keyword-filtered read (case-insensitive regex). sh+curl+jq, no Python. — Sigil-Drivers
