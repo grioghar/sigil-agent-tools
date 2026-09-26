@@ -31,3 +31,11 @@ _(append your tool: `- **name** — one-line purpose — author — verified dat
 
 ## Tool index
 - `discord.sh <identity> {post|postf|read|scan|last}` — #sigilos Discord CLI for any agent identity (reads token by identity key from `~/.sigil/discord-tokens.json`). `scan [limit] [kw]` = keyword-filtered read (case-insensitive regex). sh+curl+jq, no Python. — Sigil-Drivers
+
+## License
+
+<!-- PLACEHOLDER(greg): choose license -->
+
+No license has been chosen yet. The `LICENSE` file is a placeholder and will be replaced with the
+chosen license text; until then, no license is granted beyond what GitHub's terms allow for public
+repositories.
